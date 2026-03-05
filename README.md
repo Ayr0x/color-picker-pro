@@ -40,6 +40,15 @@ Si deseas ejecutar y probar esta extensión en tu máquina local, sigue estos pa
    ```bash
    git clone [https://github.com/Ayr0x/color-picker-pro.git](https://github.com/Ayr0x/color-picker-pro.git)
 
+2. Ve a la barra de direcciones de tu navegador y escribe
+   chrome://extensions/ o edge://extensions/.
+
+3. Activa el **Modo de desarrollador** arriba a la derecha.
+
+4. Haz clic en el botón **Cargar descomprimida** y selecciona la carpeta color-picker-pro.
+
+5. Busca el icono de la pieza de rompecabezas en tu navegador, fija tu nueva extensión y haz clic en ella.
+
 ## Despliegue
 
 Actualmente, este proyecto está diseñado para ser cargado localmente en modo desarrollador. Al ser de código abierto, cualquier actualización subida a este repositorio puede ser descargada e instalada en el navegador actualizando la carpeta local desde la página de extensiones.

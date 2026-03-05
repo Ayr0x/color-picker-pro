@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="color-picker-panel">
+    
+    <div class="color-preview-group">
+      <div id="color-block" class="color-block"></div>
+    </div>
+
+    <div class="tabs-group">
+      <button class="tab-btn active" data-tab="hex">Hex</button>
+      <button class="tab-btn" data-tab="rgb">RGB</button>
+    </div>
+
+    <div class="input-group">
+      <button id="btn-pick" class="icon-btn" title="Usar cuentagotas">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2l1.6 1.6M14.5 4l1.6 1.6M16 5.5l1.6 1.6M18 7.5L20 10l-10 10-4 1-1-4 10-10 2-2zM4 19h16" />
+        </svg>
+      </button>
+      
+      <input type="text" id="color-input" readonly value="#FFFFFF">
+      
+      <button id="btn-copy" class="icon-btn" title="Copiar al portapapeles">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="settings-group">
+      <label class="checkbox-label">
+        <input type="checkbox" id="auto-copy" checked>
+        Auto copiar
+      </label>
+      <span id="copy-status" class="copy-status">¡Copiado!</span>
+    </div>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

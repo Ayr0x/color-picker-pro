@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Color Picker Pro",
+  "version": "1.0",
+  "description": "Selecciona cualquier color de la pantalla al instante.",
+  "permissions": ["storage"], 
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Abrir Color Picker"
+  },
+  "icons": {
+    "16": "icon/icon16.png",
+    "48": "icon/icon48.png",
+    "128": "icon/icon128.png"
+  }
+}

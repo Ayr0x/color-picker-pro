@@ -40,8 +40,8 @@ Si deseas ejecutar y probar esta extensión en tu máquina local, sigue estos pa
    ```bash
    git clone [https://github.com/Ayr0x/color-picker-pro.git](https://github.com/Ayr0x/color-picker-pro.git)
 
-2. Ve a la barra de direcciones de tu navegador y escribe
-   chrome://extensions/ o edge://extensions/.
+2. Ve a la barra de direcciones de tu navegador y escribe:
+   **chrome://extensions/** o **edge://extensions/**
 
 3. Activa el **Modo de desarrollador** arriba a la derecha.
 
